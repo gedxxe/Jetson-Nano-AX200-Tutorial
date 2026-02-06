@@ -3,7 +3,6 @@ Archived build notes and troubleshooting guide for compiling Intel AX200 (iwlwif
 
 ---
 
-````md
 # Intel AX200 (iwlwifi backport) on Jetson Nano — build & archive notes
 
 > If you’re reading this again, it means one thing:  
