@@ -314,6 +314,3 @@ You should see:
 * This README exists so you don’t have to rediscover that again
 
 Good luck :)
-
-Tinggal bilang.
-```
