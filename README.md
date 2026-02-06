@@ -11,14 +11,11 @@ Archived build notes and troubleshooting guide for compiling Intel AX200 (iwlwif
 
 ## Purpose of this document
 
-This repository is an **archive-style technical note** documenting the full process of building and installing the Intel **AX200 iwlwifi backport driver** on a **Jetson Nano**.
+This repository is a personal archive of the trial-and-error process involved in getting an Intel AX200 working on a Jetson Nano running Ubuntu 20.04 with overclock enabled.
 
-It exists so that:
-- The steps don’t depend on external blogs being online
-- All failure modes encountered are documented
-- Nothing is left half-explained or “just works somehow”
+The original idea came from Hypergeek, but in practice it was not a one-shot or one-step setup. Many unexpected issues showed up along the way, including kernel header problems, build tree mismatches, permission errors, and gaps in existing documentation.
 
-Initial reference came **from Hypergeek**, but everything here reflects the actual behavior observed on Jetson Nano with L4T.
+These notes are mainly for future reference. They record what was tried, what failed, why it failed, and what finally worked, so the same debugging process does not have to be repeated again.
 
 ---
 
